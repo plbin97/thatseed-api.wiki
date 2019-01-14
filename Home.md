@@ -1,15 +1,17 @@
-Here are all the APIs about ThatSeed. 
+## Here are all the APIs about ThatSeed. 
 You can build your own Shadowsocks client with ThatSeed backend. 
 
 -------------------------------------------------
 
-Before we start, here are some important notes about ThatSeed's APIs. 
+### Before we start, here are some important notes about ThatSeed's APIs. 
 
 1, In all APIs', the parameters your are going to send should be encoded as URL encode format, just like the way of sending in HTML form. 
 
 2, In user login, ThatSeed would gives you a token (or you can call it as "key"). Please keep the token securely. It only be changed when user changes his/her password. 
 
 3, In each important operation, ThatSeed would applies Captcha to verify the user is whether a robot or a human. To learn more about Captcha in ThatSeed, please take a look in https://github.com/zcapt/. 
+
+4, All the content of HTTP response from ThatSeed would be encoded in JSON format with keys and values. 
 
 Last, Please do not attack the servers in ThatSeed. PLEEEEEase!!!
 
