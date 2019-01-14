@@ -11,7 +11,7 @@ You can build your own Shadowsocks client with ThatSeed backend.
 
 3, In each important operation, ThatSeed would applies Captcha to verify the user is whether a robot or a human. To learn more about Captcha in ThatSeed, please take a look in https://github.com/zcapt/. 
 
-4, All the content of HTTP response from ThatSeed would be encoded in JSON format with keys and values. 
+4, All the content of HTTP responses from ThatSeed would be encoded in JSON formats with keys and values. 
 
 Last, Please do not attack the servers in ThatSeed. PLEEEEEase!!!
 
