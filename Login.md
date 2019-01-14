@@ -9,7 +9,7 @@ POST
 * password - User's Password - Length lower than 30
 * captcha - Zcapt captcha's verified authID
 ### Response: 
- - HTTP status code in 400 means failure
+ HTTP status code in 400 means failure
 * status - String(16) - Login Success or Login Failed
 * details - String(64) - Detail massage
 * key - String(32) - the user's token, this is the key for communication between user and server. 
