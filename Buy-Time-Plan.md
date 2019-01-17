@@ -1,7 +1,7 @@
 # Buy Time Plan
 Use balance in user's account to pay for the time plan. 
 ### URL
-https://api.thatseed.org
+https://api.thatseed.org/timeplan/getTimeplan
 ### Method
 POST
 ### Parameters
