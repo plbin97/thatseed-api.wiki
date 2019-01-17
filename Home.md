@@ -13,6 +13,8 @@ You can build your own Shadowsocks client with ThatSeed backend.
 
 4, All the content of HTTP responses from ThatSeed would be encoded in JSON formats with keys and values. 
 
+5, In normal with out error, HTTP response code should be 200. However, HTTP response code would be 400 if any kind of error occurred. 
+
 Last, Please do not attack the servers in ThatSeed. PLEEEEEase!!!
 
 Thank you for reading that. 
