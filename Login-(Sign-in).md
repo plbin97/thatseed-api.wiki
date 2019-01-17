@@ -1,4 +1,4 @@
-# Login: 
+# Login (Sign in)
 For User login function
 ### URL: 
 https://api.thatseed.org/user/login
