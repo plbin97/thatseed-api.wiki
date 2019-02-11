@@ -15,7 +15,7 @@ Suppose the an element of the array is arr[i]:
 
 * arr[i].ip - the address of the node. 
 * arr[i].price_1g - the price for 1 GB traffic. 
-* arr[i].type - 0 means we would charge money whether you paid for time plan or not; 1 means you don't need to pay if you paid for time plan. 
+* arr[i].type - 0 means not support timeplan; 1 means support timeplan. 
 * arr[i].des - Some description about the node. 
 * arr[i].recommend - 1 means recommend
 * arr[i].name - Location of node
